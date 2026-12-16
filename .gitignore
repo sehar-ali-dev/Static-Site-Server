@@ -1,0 +1,31 @@
+# SSH Keys - NEVER commit private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+ssh_key_*
+*_deploy_key
+*_deploy_key.pub
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# SSH config with real server details
+ssh-config
+config
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log

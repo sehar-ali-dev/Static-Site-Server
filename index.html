@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Site Server Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">StaticSite<span>Server</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="container">
+            <h1>Welcome to Static Site Server</h1>
+            <p class="lead">A simple static website deployed using Nginx and rsync</p>
+            <a href="#about" class="btn">Learn More</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About This Project</h2>
+                <p>This project demonstrates how to set up a static site server using Nginx and deploy changes with rsync.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>What is a Static Site?</h3>
+                    <p>A static site is a website that delivers the same content to all users. Unlike dynamic sites that generate content on-the-fly using server-side scripting, static sites consist of HTML, CSS, JavaScript, and media files that are served exactly as stored.</p>
+                    <h3>Why Use Static Sites?</h3>
+                    <ul class="benefits">
+                        <li>⚡ Fast loading times</li>
+                        <li>🔒 Better security (no database, no server-side code)</li>
+                        <li>💰 Lower hosting costs</li>
+                        <li>🌐 Easy to scale with CDNs</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-image">
+                        <span>🖥️</span>
+                        <p>Static Site</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="alt-bg">
+        <div class="container">
+            <div class="section-title">
+                <h2>Key Features</h2>
+                <p>This deployment setup includes the following components:</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">🌐</div>
+                    <h3>Nginx Web Server</h3>
+                    <p>High-performance web server that serves static files efficiently.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔄</div>
+                    <h3>rsync Deployment</h3>
+                    <p>Fast file synchronization between local and remote servers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔑</div>
+                    <h3>SSH Authentication</h3>
+                    <p>Secure key-based authentication for server access.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📜</div>
+                    <h3>Automated Deployment</h3>
+                    <p>Simple shell script to deploy changes with one command.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact</h2>
+                <p>Get in touch to learn more about static site deployment.</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-info">
+                    <h3>Project Information</h3>
+                    <p>This is a demonstration project for learning static site deployment with Nginx and rsync.</p>
+                    <div class="info-item">
+                        <span>📧</span>
+                        <span>contact@example.com</span>
+                    </div>
+                    <div class="info-item">
+                        <span>🌍</span>
+                        <span>Deployed on Linux Server</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Static Site Server Demo. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
