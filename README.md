@@ -3,7 +3,6 @@
 Complete guide for setting up a static web server using Nginx and deploying with rsync. This project demonstrates how to serve a static website on a remote Linux server with automated deployment.
 
 **Project URL:** https://roadmap.sh/projects/static-site-server
-
 ---
 
 ## 📋 Table of Contents
@@ -668,7 +667,7 @@ You'll be prompted for your GitHub username and password (or personal access tok
 
 ### 7. Verify:
 
-Visit `https://github.com/YOUR_USERNAME/static-site-server` to see your repository.
+Visit `https://github.com/sehar-ali-dev/Static-Site-Server` to see your repository.
 
 ---
 
